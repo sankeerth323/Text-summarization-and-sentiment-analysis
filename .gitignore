@@ -1,0 +1,13 @@
+# Ignore the temp folder
+temp/
+
+# Ignore Python and Gradio caches
+__pycache__/
+.gradio/
+
+# Ignore environment variables
+.env
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
